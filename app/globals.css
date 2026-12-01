@@ -1,0 +1,24 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body{min-height:100%;color:#e6e6ee;font-family:Palatino,Georgia,serif;background:#050206}
+body{background:radial-gradient(ellipse at top,#2a0f3a 0%,#0d0612 45%,#050206 100%) fixed}
+.stack{grid-area:1/1}
+@keyframes redflash{0%,30%{background:rgba(220,20,40,.95)}100%{background:rgba(10,0,0,.94)}}
+@keyframes shardL{to{transform:translate(-90px,70px) rotate(-35deg);opacity:0}}
+@keyframes shardR{to{transform:translate(90px,90px) rotate(40deg);opacity:0}}
+@keyframes particle{0%{transform:translate(0,0);opacity:1}100%{transform:translate(var(--x),var(--y));opacity:0}}
+@keyframes darken{from{background:rgba(0,0,0,0)}to{background:rgba(0,0,0,.95)}}
+@keyframes swoop{0%{transform:translateX(-130vw) scale(.6)}60%{transform:translateX(30px) scale(1.2)}100%{transform:translateX(0) scale(1)}}
+@keyframes victim{0%,55%{transform:none;opacity:1}65%{transform:translateX(10px)}75%{transform:translateX(-10px)}100%{transform:translateY(30px) rotate(80deg);opacity:.15}}
+@keyframes pop{0%{transform:scale(.3);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes glow{0%,100%{text-shadow:0 0 12px #b00}50%{text-shadow:0 0 34px #f22}}
+@keyframes rise{0%{transform:translateY(0);opacity:.8}100%{transform:translateY(-110vh);opacity:0}}
+.a-red{animation:redflash 1.2s forwards}
+.a-shardL{animation:shardL 1.4s .9s ease-in forwards;clip-path:polygon(0 0,58% 0,42% 100%,0 100%)}
+.a-shardR{animation:shardR 1.4s .9s ease-in forwards;clip-path:polygon(58% 0,100% 0,100% 100%,42% 100%)}
+.a-p{animation:particle 1.2s .9s ease-out forwards;opacity:0}
+.a-dark{animation:darken 1s forwards}
+.a-swoop{animation:swoop 1.4s .3s both}
+.a-victim{animation:victim 3s 1s forwards}
+.a-pop{animation:pop .6s both}
+.a-glow{animation:glow 2s infinite}
+.a-rise{animation:rise 6s linear infinite}
